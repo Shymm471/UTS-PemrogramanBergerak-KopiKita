@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Banner Info Hak Akses -->
+        <TextView
+            android:id="@+id/tvBannerInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/coffee_light"
+            android:padding="14dp"
+            android:text="Selamat Datang di KopiKita!"
+            android:textColor="@color/coffee_dark"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fitur Utama Aplikasi:"
+            android:textColor="@color/coffee_dark"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Fitur 1: Bisa Diakses Semua (Admin & User) -->
+        <Button
+            android:id="@+id/btnFiturKatalog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/coffee_dark"
+            android:text="1. Lihat Katalog Menu Kopi (Semua)"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Fitur 2: Khusus Admin -->
+        <Button
+            android:id="@+id/btnFiturKelolaMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/coffee_medium"
+            android:text="2. Kelola Harga &amp; Stok Menu (Khusus Admin)"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Fitur 3: Khusus Admin -->
+        <Button
+            android:id="@+id/btnFiturLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/coffee_medium"
+            android:text="3. Laporan Omzet Penjualan (Khusus Admin)"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>
